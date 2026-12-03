@@ -1,26 +1,26 @@
 {
-    "update_time": "2026-12-02 16:41:35",
+    "update_time": "2026-12-03 20:57:38",
     "results": [
         {
             "display_name": "标普500",
             "method": "3年收盘价百分位",
-            "percentile_val": 87.17,
+            "percentile_val": 87.29,
             "target_weight": 32.0,
-            "suggested_pos": 9.68
+            "suggested_pos": 9.65
         },
         {
             "display_name": "纳斯达克100",
             "method": "3年收盘价百分位",
-            "percentile_val": 74.69,
+            "percentile_val": 76.48,
             "target_weight": 32.0,
-            "suggested_pos": 12.88
+            "suggested_pos": 12.42
         },
         {
             "display_name": "日经225",
             "method": "3年收盘价百分位",
-            "percentile_val": 70.87,
+            "percentile_val": 71.54,
             "target_weight": 6.0,
-            "suggested_pos": 2.6
+            "suggested_pos": 2.57
         },
         {
             "display_name": "英国富时100",
@@ -32,30 +32,30 @@
         {
             "display_name": "法国CAC40",
             "method": "3年收盘价百分位",
-            "percentile_val": 80.53,
+            "percentile_val": 80.65,
             "target_weight": 4.0,
             "suggested_pos": 1.42
         },
         {
             "display_name": "德国DAX",
             "method": "3年收盘价百分位",
-            "percentile_val": 90.54,
+            "percentile_val": 90.75,
             "target_weight": 4.0,
             "suggested_pos": 1.1
         },
         {
             "display_name": "恒生指数",
             "method": "3年收盘价百分位",
-            "percentile_val": 60.27,
+            "percentile_val": 59.22,
             "target_weight": 3.0,
-            "suggested_pos": 1.55
+            "suggested_pos": 1.58
         },
         {
             "display_name": "恒生科技",
             "method": "3年收盘价百分位",
-            "percentile_val": 15.86,
+            "percentile_val": 14.53,
             "target_weight": 3.0,
-            "suggested_pos": 2.62
+            "suggested_pos": 2.65
         }
     ]
 }
