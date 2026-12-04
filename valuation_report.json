@@ -1,26 +1,26 @@
 {
-    "update_time": "2026-12-03 20:57:38",
+    "update_time": "2026-12-04 10:36:03",
     "results": [
         {
             "display_name": "标普500",
             "method": "3年收盘价百分位",
-            "percentile_val": 87.29,
+            "percentile_val": 87.37,
             "target_weight": 32.0,
-            "suggested_pos": 9.65
+            "suggested_pos": 9.63
         },
         {
             "display_name": "纳斯达克100",
             "method": "3年收盘价百分位",
-            "percentile_val": 76.48,
+            "percentile_val": 76.59,
             "target_weight": 32.0,
-            "suggested_pos": 12.42
+            "suggested_pos": 12.39
         },
         {
             "display_name": "日经225",
             "method": "3年收盘价百分位",
-            "percentile_val": 71.54,
+            "percentile_val": 69.87,
             "target_weight": 6.0,
-            "suggested_pos": 2.57
+            "suggested_pos": 2.65
         },
         {
             "display_name": "英国富时100",
@@ -32,30 +32,30 @@
         {
             "display_name": "法国CAC40",
             "method": "3年收盘价百分位",
-            "percentile_val": 80.65,
+            "percentile_val": 80.89,
             "target_weight": 4.0,
-            "suggested_pos": 1.42
+            "suggested_pos": 1.41
         },
         {
             "display_name": "德国DAX",
             "method": "3年收盘价百分位",
-            "percentile_val": 90.75,
+            "percentile_val": 91.29,
             "target_weight": 4.0,
-            "suggested_pos": 1.1
+            "suggested_pos": 1.08
         },
         {
             "display_name": "恒生指数",
             "method": "3年收盘价百分位",
-            "percentile_val": 59.22,
+            "percentile_val": 56.21,
             "target_weight": 3.0,
-            "suggested_pos": 1.58
+            "suggested_pos": 1.65
         },
         {
             "display_name": "恒生科技",
             "method": "3年收盘价百分位",
-            "percentile_val": 14.53,
+            "percentile_val": 12.1,
             "target_weight": 3.0,
-            "suggested_pos": 2.65
+            "suggested_pos": 2.71
         }
     ]
 }
