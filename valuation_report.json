@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-05 02:50:57",
+    "update_time": "2026-12-06 02:13:30",
     "results": [
         {
             "display_name": "标普500",
@@ -53,9 +53,9 @@
         {
             "display_name": "恒生科技",
             "method": "3年收盘价百分位",
-            "percentile_val": 13.98,
+            "percentile_val": 12.1,
             "target_weight": 3.0,
-            "suggested_pos": 2.66
+            "suggested_pos": 2.71
         }
     ]
 }
