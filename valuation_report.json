@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-06 02:13:30",
+    "update_time": "2026-12-07 02:24:48",
     "results": [
         {
             "display_name": "标普500",
@@ -18,9 +18,9 @@
         {
             "display_name": "日经225",
             "method": "3年收盘价百分位",
-            "percentile_val": 69.87,
+            "percentile_val": 69.68,
             "target_weight": 6.0,
-            "suggested_pos": 2.65
+            "suggested_pos": 2.66
         },
         {
             "display_name": "英国富时100",
@@ -46,16 +46,16 @@
         {
             "display_name": "恒生指数",
             "method": "3年收盘价百分位",
-            "percentile_val": 56.21,
+            "percentile_val": 56.61,
             "target_weight": 3.0,
-            "suggested_pos": 1.65
+            "suggested_pos": 1.64
         },
         {
             "display_name": "恒生科技",
             "method": "3年收盘价百分位",
-            "percentile_val": 12.1,
+            "percentile_val": 13.65,
             "target_weight": 3.0,
-            "suggested_pos": 2.71
+            "suggested_pos": 2.67
         }
     ]
 }
