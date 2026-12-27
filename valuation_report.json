@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-26 01:01:25",
+    "update_time": "2026-12-27 00:31:13",
     "results": [
         {
             "display_name": "标普500",
@@ -18,9 +18,9 @@
         {
             "display_name": "日经225",
             "method": "3年收盘价百分位",
-            "percentile_val": 71.5,
+            "percentile_val": 70.6,
             "target_weight": 6.0,
-            "suggested_pos": 2.57
+            "suggested_pos": 2.61
         },
         {
             "display_name": "英国富时100",
