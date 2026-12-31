@@ -1,61 +1,61 @@
 {
-    "update_time": "2026-12-30 01:49:59",
+    "update_time": "2026-12-31 01:36:16",
     "results": [
         {
             "display_name": "标普500",
             "method": "3年收盘价百分位",
-            "percentile_val": 86.41,
+            "percentile_val": 84.43,
             "target_weight": 32.0,
-            "suggested_pos": 9.88
+            "suggested_pos": 10.39
         },
         {
             "display_name": "纳斯达克100",
             "method": "3年收盘价百分位",
-            "percentile_val": 76.79,
+            "percentile_val": 75.44,
             "target_weight": 32.0,
-            "suggested_pos": 12.34
+            "suggested_pos": 12.69
         },
         {
             "display_name": "日经225",
             "method": "3年收盘价百分位",
-            "percentile_val": 72.66,
+            "percentile_val": 71.84,
             "target_weight": 6.0,
-            "suggested_pos": 2.51
+            "suggested_pos": 2.55
         },
         {
             "display_name": "英国富时100",
             "method": "3年收盘价百分位",
-            "percentile_val": 98.86,
+            "percentile_val": 99.07,
             "target_weight": 6.0,
-            "suggested_pos": 1.25
+            "suggested_pos": 1.24
         },
         {
             "display_name": "法国CAC40",
             "method": "3年收盘价百分位",
-            "percentile_val": 82.56,
+            "percentile_val": 82.29,
             "target_weight": 4.0,
-            "suggested_pos": 1.36
+            "suggested_pos": 1.37
         },
         {
             "display_name": "德国DAX",
             "method": "3年收盘价百分位",
-            "percentile_val": 96.93,
+            "percentile_val": 97.31,
             "target_weight": 4.0,
-            "suggested_pos": 0.9
+            "suggested_pos": 0.89
         },
         {
             "display_name": "恒生指数",
             "method": "3年收盘价百分位",
-            "percentile_val": 58.21,
+            "percentile_val": 57.93,
             "target_weight": 3.0,
-            "suggested_pos": 1.6
+            "suggested_pos": 1.61
         },
         {
             "display_name": "恒生科技",
             "method": "3年收盘价百分位",
-            "percentile_val": 14.2,
+            "percentile_val": 13.87,
             "target_weight": 3.0,
-            "suggested_pos": 2.66
+            "suggested_pos": 2.67
         }
     ]
 }
